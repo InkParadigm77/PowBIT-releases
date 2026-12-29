@@ -1,0 +1,7 @@
+- All 12 modules, with a badge for each
+- Final test, course badge and course certificate
+- Daily review and weak-skill practice
+- Your own notes, a glossary and a DAX reference
+- A progress page
+- Backup and restore
+- Report a question
