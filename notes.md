@@ -1,0 +1,3 @@
+- First full release: 12 modules, final test, badges and certificates
+- All lessons and questions rechecked against current Microsoft documentation
+- Two outdated answer choices and eight source links corrected
